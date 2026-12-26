@@ -1,3 +1,5 @@
+old project for learning git we did in school, preserved as history 
+
 # RRR (Real reading right?)
 # DYWST (Do you want some tea?)
 # IDOC (I drink only coffe!)
